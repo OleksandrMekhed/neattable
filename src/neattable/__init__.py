@@ -1,7 +1,3 @@
-"""
-neattable: small, dependency-free tables and text styles for the terminal.
-"""
-
 from .style import bold, italic, plain, style
 from .table import Table, print_table
 from .width import display_width
