@@ -242,7 +242,7 @@ print_table(["Name"], [["Lukas"]], border="==")
 ## Development
 
 ```bash
-git clone https://github.com/Z-nea/neattable.git
+git clone https://github.com/OleksandrMekhed/neattable
 cd neattable
 python3 -m venv .venv
 source .venv/bin/activate

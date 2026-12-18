@@ -31,9 +31,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Z-nea/neattable"
-Source = "https://github.com/Z-nea/neattable"
-Issues = "https://github.com/Z-nea/neattable/issues"
+Homepage = "https://github.com/OleksandrMekhed/neattable"
+Source = "https://github.com/OleksandrMekhed/neattable"
+Issues = "https://github.com/OleksandrMekhed/neattable/issues"
 
 [project.optional-dependencies]
 dev = ["pytest"]
